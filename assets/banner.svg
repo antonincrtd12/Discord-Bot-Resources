@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Discord Bot Resources">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1e1f3b"/><stop offset="1" stop-color="#5865F2"/></linearGradient></defs>
+<rect width="1200" height="300" rx="20" fill="url(#g)"/>
+<g stroke="#fff" stroke-opacity=".15" fill="none" stroke-width="2"><circle cx="1050" cy="80" r="140"/><circle cx="1050" cy="80" r="90"/><circle cx="120" cy="290" r="110"/></g>
+<g font-family="Segoe UI,Helvetica,Arial,sans-serif" fill="#fff" text-anchor="middle"><text x="600" y="150" font-size="64" font-weight="700">Discord Bot Resources</text><text x="600" y="200" font-size="24" fill-opacity=".8">Libraries, hosting, APIs, tools and learning material for bot developers</text></g>
+</svg>

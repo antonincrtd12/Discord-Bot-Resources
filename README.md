@@ -1,27 +1,17 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,30&height=220&section=header&text=Discord%20Bot%20Dev&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=%20The%20Ultimate%20Resource%20Hub%20for%20Bot%20Developers&descAlignY=60&descSize=16&descColor=a0a0ff" />
+<img src="assets/banner.svg" alt="Discord Bot Resources" width="100%">
 
-<br/>
+[![Resources](https://img.shields.io/badge/Resources-179-5865F2?style=for-the-badge&logo=discord&logoColor=white)](#libraries)
+[![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-57F287?style=for-the-badge&logo=github&logoColor=white)](CONTRIBUTING.md)
+[![License](https://img.shields.io/badge/License-MIT-FEE75C?style=for-the-badge)](LICENSE)
+[![Stars](https://img.shields.io/github/stars/saecodess/Discord-Bot-Resources?style=for-the-badge)](https://github.com/saecodess/Discord-Bot-Resources/stargazers)
 
-[![Resources](https://img.shields.io/badge/Resources-300%2B-5865F2?style=for-the-badge&logo=discord&logoColor=white)](.)
-[![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-57F287?style=for-the-badge&logo=github&logoColor=white)](./CONTRIBUTING.md)
-[![Discord API](https://img.shields.io/badge/Discord%20API-v10-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/developers/docs)
-[![Maintained](https://img.shields.io/badge/Maintained-Yes-57F287?style=for-the-badge)](.)
-[![License](https://img.shields.io/badge/License-MIT-FEE75C?style=for-the-badge)](./LICENSE)
-
-<br/>
-
-> A beautifully curated collection of libraries, tools, APIs, hosting platforms,  
-> learning resources, and everything in between — for building **production-grade Discord bots**.
-
-<br/>
+A curated list of resources for building production-grade Discord bots.
 
 </div>
 
----
-
-## 🏷️ Legend
+## Legend
 
 | Badge | Meaning |
 |-------|---------|
@@ -30,34 +20,29 @@
 | ![Freemium](https://img.shields.io/badge/FREEMIUM-FEE75C?style=flat-square&labelColor=333) | Limited free tier |
 | ![OSS](https://img.shields.io/badge/OPEN--SOURCE-5865F2?style=flat-square) | Open Source |
 
-> ⚠️ Always check a library's license before using it in production.
+> Always check a library's license before using it in production.
 
 ---
 
-## 📚 Table of Contents
+## Contents
 
-<details open>
-<summary><b>Click to expand / collapse</b></summary>
-
-- [📦 Libraries & Wrappers](#-libraries--wrappers)
-- [☁️ Hosting & Infrastructure](#%EF%B8%8F-hosting--infrastructure)
-- [🗄️ Databases](#%EF%B8%8F-databases)
-- [🔌 APIs & Integrations](#-apis--integrations)
-- [🛠️ Tools & Utilities](#%EF%B8%8F-tools--utilities)
-- [🎨 Assets & Design](#-assets--design)
-- [📋 Templates & Boilerplates](#-templates--boilerplates)
-- [🔒 Security & Anti-Abuse](#-security--anti-abuse)
-- [📖 Learning Resources](#-learning-resources)
-- [💬 Communities](#-communities)
-- [📊 Bot Listing Platforms](#-bot-listing-platforms)
-
-</details>
+- <img src="assets/package.svg" width="16" alt=""> [Libraries & Wrappers](#libraries)
+- <img src="assets/cloud.svg" width="16" alt=""> [Hosting & Infrastructure](#hosting)
+- <img src="assets/database.svg" width="16" alt=""> [Databases](#databases)
+- <img src="assets/plug.svg" width="16" alt=""> [APIs & Integrations](#apis)
+- <img src="assets/wrench.svg" width="16" alt=""> [Tools & Utilities](#tools)
+- <img src="assets/palette.svg" width="16" alt=""> [Assets & Design](#assets)
+- <img src="assets/layout-template.svg" width="16" alt=""> [Templates & Boilerplates](#templates)
+- <img src="assets/shield.svg" width="16" alt=""> [Security & Anti-Abuse](#security)
+- <img src="assets/book-open.svg" width="16" alt=""> [Learning Resources](#learning)
+- <img src="assets/users.svg" width="16" alt=""> [Communities](#communities)
+- <img src="assets/chart-column.svg" width="16" alt=""> [Bot Listing Platforms](#listings)
 
 ---
 
-## 📦 Libraries & Wrappers
+<a name="libraries"></a>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=5865F2&height=3&section=header" width="100%"/>
+## <img src="assets/package.svg" width="24" alt=""> Libraries & Wrappers
 
 ### <img src="https://skillicons.dev/icons?i=js,ts" height="20"/> JavaScript & TypeScript
 
@@ -109,7 +94,7 @@
 | [Javacord](https://javacord.org/) | Easy-to-use Java library with a clean, modern async API. | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
 | [Discord4J](https://discord4j.com/) | Reactive Java library built on Project Reactor — ideal for Spring Boot bots. | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
 | [Kord](https://kord.dev/) | Idiomatic Kotlin coroutine-based library for the Discord API. | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
-| [KordEx](https://kordex.dev/) - | Batteries-included extension framework built on Kord. Slash commands, pagination, more. | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
+| [KordEx](https://kordex.dev/) | Batteries-included extension framework built on Kord. Slash commands, pagination, more. | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
 
 </details>
 
@@ -148,27 +133,27 @@
 
 ---
 
-## ☁️ Hosting & Infrastructure
+<a name="hosting"></a>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=57F287&height=3&section=header" width="100%"/>
+## <img src="assets/cloud.svg" width="24" alt=""> Hosting & Infrastructure
 
-### 🚀 Cloud Platforms
+### Cloud Platforms
 
 <details open>
 <summary><b>Show platforms</b></summary>
 
 | Platform | Notes | Pricing |
 |----------|-------|---------|
-| [Railway](https://railway.app/) | Best UX for bot hosting. Docker/Nixpacks, GitHub deploy, env management. ⭐ Recommended | ![Freemium](https://img.shields.io/badge/FREEMIUM-FEE75C?style=flat-square&labelColor=333) |
+| [Railway](https://railway.app/) | Best UX for bot hosting. Docker/Nixpacks, GitHub deploy, env management. **Recommended.** | ![Freemium](https://img.shields.io/badge/FREEMIUM-FEE75C?style=flat-square&labelColor=333) |
 | [Render](https://render.com/) | Easy GitHub auto-deploy. Persistent disk. Background workers. | ![Freemium](https://img.shields.io/badge/FREEMIUM-FEE75C?style=flat-square&labelColor=333) |
-| [Fly.io](https://fly.io/) | Docker-based edge hosting. Fast deploys, generous free allowances. | ![Freemium](https://img.shields.io/badge/FREEMIUM-FEE75C?style=flat-square&labelColor=333) |
+| [Fly.io](https://fly.io/) | Docker-based edge hosting. Fast deploys, usage-based pricing. | ![Freemium](https://img.shields.io/badge/FREEMIUM-FEE75C?style=flat-square&labelColor=333) |
 | [Koyeb](https://www.koyeb.com/) | Serverless-friendly, solid free tier. Great for Lavalink. | ![Freemium](https://img.shields.io/badge/FREEMIUM-FEE75C?style=flat-square&labelColor=333) |
 | [Heroku](https://www.heroku.com/) | Classic PaaS, reliable, Procfile-based. No free tier anymore. | ![Paid](https://img.shields.io/badge/PAID-ED4245?style=flat-square) |
 | [DigitalOcean App Platform](https://www.digitalocean.com/products/app-platform) | Simple container deployment with auto-scaling. | ![Paid](https://img.shields.io/badge/PAID-ED4245?style=flat-square) |
 
 </details>
 
-### 🖥️ VPS Providers
+### VPS Providers
 
 <details>
 <summary><b>Show VPS options</b></summary>
@@ -184,7 +169,7 @@
 
 </details>
 
-### 🐳 Containerization
+### Containerization
 
 <details>
 <summary><b>Show tools</b></summary>
@@ -201,9 +186,9 @@
 
 ---
 
-## 🗄️ Databases
+<a name="databases"></a>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=EB459E&height=3&section=header" width="100%"/>
+## <img src="assets/database.svg" width="24" alt=""> Databases
 
 ### Relational (SQL)
 
@@ -212,7 +197,7 @@
 
 | Database | Description | Badge |
 |----------|-------------|-------|
-| [PostgreSQL](https://www.postgresql.org/) | Best open-source relational DB. Preferred for complex production bot data. ⭐ | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
+| [PostgreSQL](https://www.postgresql.org/) | Best open-source relational DB. Preferred for complex production bot data. **Recommended.** | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
 | [SQLite](https://www.sqlite.org/) | Zero-config file-based DB. Perfect for single-instance or small bots. | ![Free](https://img.shields.io/badge/FREE-57F287?style=flat-square) |
 | [MySQL / MariaDB](https://mariadb.org/) | Popular relational DB. MariaDB is the actively maintained community fork. | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
 | [Supabase](https://supabase.com/) | Open-source Firebase alternative on Postgres. Great dashboard + free tier. | ![Freemium](https://img.shields.io/badge/FREEMIUM-FEE75C?style=flat-square&labelColor=333) |
@@ -227,34 +212,34 @@
 
 | Database | Description | Badge |
 |----------|-------------|-------|
-| [MongoDB](https://www.mongodb.com/) | Document-based NoSQL. Very popular in the Discord bot community. ⭐ | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
+| [MongoDB](https://www.mongodb.com/) | Document-based NoSQL. Very popular in the Discord bot community. **Recommended.** | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
 | [MongoDB Atlas](https://www.mongodb.com/atlas) | Cloud MongoDB. Free M0 tier is great for small/medium bots. | ![Freemium](https://img.shields.io/badge/FREEMIUM-FEE75C?style=flat-square&labelColor=333) |
 | [Firebase Firestore](https://firebase.google.com/products/firestore) | Google's scalable NoSQL with real-time listeners. | ![Freemium](https://img.shields.io/badge/FREEMIUM-FEE75C?style=flat-square&labelColor=333) |
 
 </details>
 
-### ⚡ In-Memory / Cache
+### In-Memory / Cache
 
 <details>
 <summary><b>Show options</b></summary>
 
 | Tool | Description | Badge |
 |------|-------------|-------|
-| [Redis](https://redis.io/) | In-memory key-value store. Essential for caching, rate limits, cross-shard state, pub/sub. ⭐ | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
+| [Redis](https://redis.io/) | In-memory key-value store. Essential for caching, rate limits, cross-shard state, pub/sub. **Recommended.** | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
 | [Upstash](https://upstash.com/) | Serverless Redis with a generous free tier. Zero infra to manage. | ![Freemium](https://img.shields.io/badge/FREEMIUM-FEE75C?style=flat-square&labelColor=333) |
 | [KeyDB](https://docs.keydb.dev/) | Multithreaded Redis-compatible alternative — faster for high concurrency. | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
 | [DragonflyDB](https://www.dragonflydb.io/) | High-performance Redis/Memcached compatible in-memory store. | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
 
 </details>
 
-### 🔁 ORMs & ODMs
+### ORMs & ODMs
 
 <details>
 <summary><b>Show ORMs</b></summary>
 
 | ORM | Language | Description | Badge |
 |-----|----------|-------------|-------|
-| [Prisma](https://www.prisma.io/) | TypeScript | Auto-generated types, migrations, clean schema DSL. ⭐ | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
+| [Prisma](https://www.prisma.io/) | TypeScript | Auto-generated types, migrations, clean schema DSL. **Recommended.** | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
 | [Drizzle ORM](https://orm.drizzle.team/) | TypeScript | Lightweight, fully typed, zero overhead. Excellent DX. | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
 | [TypeORM](https://typeorm.io/) | TypeScript | Full-featured with decorator support and many DB drivers. | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
 | [Mongoose](https://mongoosejs.com/) | Node.js | Standard MongoDB ODM for Node.js. | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
@@ -266,22 +251,22 @@
 
 ---
 
-## 🔌 APIs & Integrations
+<a name="apis"></a>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=FEE75C&height=3&section=header" width="100%"/>
+## <img src="assets/plug.svg" width="24" alt=""> APIs & Integrations
 
-### 🎵 Music & Audio
+### Music & Audio
 
 <details open>
 <summary><b>Show music tools</b></summary>
 
 | Tool | Description | Badge |
 |------|-------------|-------|
-| [Lavalink](https://github.com/lavalink-devs/Lavalink) | Java-based audio sending node using Lavaplayer. Backbone of most music bots. ⭐ | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
+| [Lavalink](https://github.com/lavalink-devs/Lavalink) | Java-based audio sending node using Lavaplayer. Backbone of most music bots. **Recommended.** | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
 | [Lavaplayer](https://github.com/lavalink-devs/lavaplayer) | Java audio player — handles YouTube, Spotify, SoundCloud, HTTP streams. | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
 | [Kazagumo](https://github.com/Takiyo0/Kazagumo) | Node.js Lavalink wrapper with playlist/filter management. | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
 | [Shoukaku](https://github.com/Deivu/Shoukaku) | Stable Lavalink wrapper for discord.js with multi-node support. | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
-| [Wavelink](https://github.com/PythonDiscord/Wavelink) | Async Python Lavalink v4 wrapper for discord.py / Pycord. | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
+| [Wavelink](https://github.com/PythonistaGuild/Wavelink) | Async Python Lavalink v4 wrapper for discord.py / Pycord. | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
 | [Pomice](https://github.com/cloudwithax/pomice) | Lightweight async Python Lavalink client. | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
 | [Mafic](https://github.com/ooliver1/mafic) | Python Lavalink v4 client supporting hikari and discord.py. | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
 | [Spotify Web API](https://developer.spotify.com/documentation/web-api) | Track/album/playlist metadata. Free for development use. | ![Free](https://img.shields.io/badge/FREE-57F287?style=flat-square) |
@@ -290,24 +275,24 @@
 
 </details>
 
-### 🖼️ Image Generation
+### Image Generation
 
 <details>
 <summary><b>Show image tools</b></summary>
 
 | Tool | Language | Description | Badge |
 |------|----------|-------------|-------|
-| [@napi-rs/canvas](https://github.com/Brooooooklyn/canvas) | Node.js | Fastest canvas using Skia bindings. Best for high-throughput card rendering. ⭐ | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
+| [@napi-rs/canvas](https://github.com/Brooooooklyn/canvas) | Node.js | Fastest canvas using Skia bindings. Best for high-throughput card rendering. **Recommended.** | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
 | [node-canvas](https://github.com/Automattic/node-canvas) | Node.js | Stable, well-documented Cairo-based canvas. | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
 | [sharp](https://sharp.pixelplumbing.com/) | Node.js | High-performance image processing — resize, convert, composite. | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
-| [Jimp](https://github.com/jimp-ts/jimp) | Node.js | Pure JS image processing with zero native deps. | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
-| [Pillow](https://pillow.readthedocs.io/) | Python | Standard Python imaging library. Great for rank cards and welcome images. ⭐ | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
-| [canvacord](https://github.com/devsgreen/canvacord) | Node.js | Pre-built Discord image tools — rank cards, welcome banners, etc. | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
+| [Jimp](https://github.com/jimp-dev/jimp) | Node.js | Pure JS image processing with zero native deps. | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
+| [Pillow](https://pillow.readthedocs.io/) | Python | Standard Python imaging library. Great for rank cards and welcome images. **Recommended.** | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
+| [canvacord](https://github.com/neplextech/canvacord) | Node.js | Pre-built Discord image tools — rank cards, welcome banners, etc. | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
 | [Bannerbear](https://www.bannerbear.com/) | API | Auto-generate images from templates via API. | ![Freemium](https://img.shields.io/badge/FREEMIUM-FEE75C?style=flat-square&labelColor=333) |
 
 </details>
 
-### 🤖 AI & Language Models
+### AI & Language Models
 
 <details>
 <summary><b>Show AI APIs</b></summary>
@@ -317,14 +302,14 @@
 | [OpenAI API](https://platform.openai.com/) | GPT-4o, DALL·E. Most popular AI API in Discord bots. | ![Freemium](https://img.shields.io/badge/FREEMIUM-FEE75C?style=flat-square&labelColor=333) |
 | [Anthropic API](https://www.anthropic.com/api) | Claude models — strong reasoning, 200k context, tool use. | ![Freemium](https://img.shields.io/badge/FREEMIUM-FEE75C?style=flat-square&labelColor=333) |
 | [Google Gemini API](https://ai.google.dev/) | Google's multimodal AI. Generous free tier via Google AI Studio. | ![Freemium](https://img.shields.io/badge/FREEMIUM-FEE75C?style=flat-square&labelColor=333) |
-| [Groq](https://groq.com/) | Ultra-fast inference for open models (Llama, Mixtral). Very generous free tier. ⭐ | ![Freemium](https://img.shields.io/badge/FREEMIUM-FEE75C?style=flat-square&labelColor=333) |
+| [Groq](https://groq.com/) | Ultra-fast inference for open models (Llama, Mixtral). Very generous free tier. **Recommended.** | ![Freemium](https://img.shields.io/badge/FREEMIUM-FEE75C?style=flat-square&labelColor=333) |
 | [Ollama](https://ollama.com/) | Run open-source LLMs locally. Zero API cost for self-hosted bots. | ![Free](https://img.shields.io/badge/FREE-57F287?style=flat-square) |
 | [Hugging Face Inference API](https://huggingface.co/inference-api) | Access thousands of open-source models via one API. | ![Freemium](https://img.shields.io/badge/FREEMIUM-FEE75C?style=flat-square&labelColor=333) |
 | [Replicate](https://replicate.com/) | Run ML models via API — no GPU setup needed. | ![Freemium](https://img.shields.io/badge/FREEMIUM-FEE75C?style=flat-square&labelColor=333) |
 
 </details>
 
-### 🎮 Games & Entertainment
+### Games & Entertainment
 
 <details>
 <summary><b>Show game APIs</b></summary>
@@ -342,7 +327,7 @@
 
 </details>
 
-### 🌐 Utility APIs
+### Utility APIs
 
 <details>
 <summary><b>Show utility APIs</b></summary>
@@ -356,18 +341,17 @@
 | [Reddit API](https://www.reddit.com/dev/api/) | Fetch posts, memes, subreddit feeds. | ![Free](https://img.shields.io/badge/FREE-57F287?style=flat-square) |
 | [NASA APOD](https://api.nasa.gov/) | Astronomy picture of the day + other space datasets. | ![Free](https://img.shields.io/badge/FREE-57F287?style=flat-square) |
 | [DictionaryAPI.dev](https://dictionaryapi.dev/) | Free English dictionary. No auth required. | ![Free](https://img.shields.io/badge/FREE-57F287?style=flat-square) |
-| [Perspective API](https://www.perspectiveapi.com/) | ML-based toxicity detection by Google Jigsaw. | ![Free](https://img.shields.io/badge/FREE-57F287?style=flat-square) |
 | [ExchangeRate-API](https://www.exchangerate-api.com/) | Currency exchange rates. 1,500 req/month free. | ![Freemium](https://img.shields.io/badge/FREEMIUM-FEE75C?style=flat-square&labelColor=333) |
 
 </details>
 
 ---
 
-## 🛠️ Tools & Utilities
+<a name="tools"></a>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=ED4245&height=3&section=header" width="100%"/>
+## <img src="assets/wrench.svg" width="24" alt=""> Tools & Utilities
 
-### 🔧 Dev Tools
+### Dev Tools
 
 <details open>
 <summary><b>Show dev tools</b></summary>
@@ -386,14 +370,14 @@
 
 </details>
 
-### 🧱 Embed & UI Builders
+### Embed & UI Builders
 
 <details>
 <summary><b>Show builders</b></summary>
 
 | Tool | Description | Badge |
 |------|-------------|-------|
-| [Discohook](https://discohook.org/) | Most popular visual embed builder. Preview and export webhook payloads. ⭐ | ![Free](https://img.shields.io/badge/FREE-57F287?style=flat-square) |
+| [Discohook](https://discohook.org/) | Most popular visual embed builder. Preview and export webhook payloads. **Recommended.** | ![Free](https://img.shields.io/badge/FREE-57F287?style=flat-square) |
 | [Message.style](https://message.style/) | Full embed + component builder with built-in webhook sender. | ![Free](https://img.shields.io/badge/FREE-57F287?style=flat-square) |
 | [Embed Visualizer](https://leovoel.github.io/embed-visualizer/) | Simple live embed preview tool. | ![Free](https://img.shields.io/badge/FREE-57F287?style=flat-square) |
 | [Webhook.site](https://webhook.site/) | Inspect and debug incoming webhook payloads in real time. | ![Freemium](https://img.shields.io/badge/FREEMIUM-FEE75C?style=flat-square&labelColor=333) |
@@ -401,14 +385,14 @@
 
 </details>
 
-### 📊 Monitoring & Logging
+### Monitoring & Logging
 
 <details>
 <summary><b>Show monitoring tools</b></summary>
 
 | Tool | Description | Badge |
 |------|-------------|-------|
-| [Sentry](https://sentry.io/) | Error tracking + performance monitoring. Free tier for small projects. ⭐ | ![Freemium](https://img.shields.io/badge/FREEMIUM-FEE75C?style=flat-square&labelColor=333) |
+| [Sentry](https://sentry.io/) | Error tracking + performance monitoring. Free tier for small projects. **Recommended.** | ![Freemium](https://img.shields.io/badge/FREEMIUM-FEE75C?style=flat-square&labelColor=333) |
 | [BetterStack (Logtail)](https://betterstack.com/logtail) | Modern structured logging platform. Great free tier. | ![Freemium](https://img.shields.io/badge/FREEMIUM-FEE75C?style=flat-square&labelColor=333) |
 | [Grafana Cloud](https://grafana.com/products/cloud/) | Dashboards, alerting, and Prometheus support. Free tier available. | ![Freemium](https://img.shields.io/badge/FREEMIUM-FEE75C?style=flat-square&labelColor=333) |
 | [Pino](https://getpino.io/) | Extremely fast Node.js JSON logger. Best performance vs Winston. | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
@@ -420,25 +404,25 @@
 
 ---
 
-## 🎨 Assets & Design
+<a name="assets"></a>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,30&height=3&section=header" width="100%"/>
+## <img src="assets/palette.svg" width="24" alt=""> Assets & Design
 
-### 🖌️ Canvas & Image Libraries
+### Canvas & Image Libraries
 
 <details open>
 <summary><b>Show libraries</b></summary>
 
 | Library | Description | Badge |
 |---------|-------------|-------|
-| [@napi-rs/canvas](https://github.com/Brooooooklyn/canvas) | Fastest Node.js canvas via Skia. Recommended for high-throughput rendering. ⭐ | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
+| [@napi-rs/canvas](https://github.com/Brooooooklyn/canvas) | Fastest Node.js canvas via Skia. **Recommended** for high-throughput rendering. | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
 | [sharp](https://sharp.pixelplumbing.com/) | High-performance image transformations — resize, convert, watermark. | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
 | [Pillow](https://pillow.readthedocs.io/) | Standard Python imaging library for rank cards and composite images. | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
-| [canvacord](https://github.com/devsgreen/canvacord) | Pre-built Discord card generators — rank, welcome, and profile cards. | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
+| [canvacord](https://github.com/neplextech/canvacord) | Pre-built Discord card generators — rank, welcome, and profile cards. | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
 
 </details>
 
-### 🎨 Color & Design Tools
+### Color & Design Tools
 
 <details>
 <summary><b>Show design tools</b></summary>
@@ -453,7 +437,7 @@
 
 </details>
 
-### 🔠 Icon & Font Resources
+### Icon & Font Resources
 
 <details>
 <summary><b>Show icons & fonts</b></summary>
@@ -470,7 +454,7 @@
 
 </details>
 
-### 🪄 README Enhancement Tools
+### README Enhancement Tools
 
 > These are the exact tools used to style **this very README**.
 
@@ -489,16 +473,17 @@
 
 ---
 
-## 📋 Templates & Boilerplates
+<a name="templates"></a>
+
+## <img src="assets/layout-template.svg" width="24" alt=""> Templates & Boilerplates
 
 <details open>
 <summary><b>Show templates</b></summary>
 
 | Template | Description | Badge |
 |----------|-------------|-------|
-| [RoboDanny (discord.py)](https://github.com/Rapptz/RoboDanny) | Rapptz's own production bot — legendary reference codebase. ⭐ | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
+| [RoboDanny (discord.py)](https://github.com/Rapptz/RoboDanny) | Rapptz's own production bot — legendary reference codebase. **Recommended.** | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
 | [Sapphire Examples](https://github.com/sapphiredev/examples) | Official Sapphire Framework boilerplate and full examples. | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
-| [discord.js v14 Template](https://github.com/iCrawl/discord-typescript-bot) | Production-quality discord.js v14 TypeScript starter. | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
 | [TJ-Bot (Java)](https://github.com/Together-Java/TJ-Bot) | Open-source production JDA bot — great reference for Java. | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
 | [Pterodactyl Panel](https://pterodactyl.io/) | Self-hostable server management panel — deploy and manage bots visually. | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
 | [Coolify](https://coolify.io/) | Self-hosted Heroku/Netlify alternative. Deploy bots from GitHub in one click. | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
@@ -507,15 +492,16 @@
 
 ---
 
-## 🔒 Security & Anti-Abuse
+<a name="security"></a>
+
+## <img src="assets/shield.svg" width="24" alt=""> Security & Anti-Abuse
 
 <details open>
 <summary><b>Show security tools</b></summary>
 
 | Tool | Description | Badge |
 |------|-------------|-------|
-| [rate-limiter-flexible](https://github.com/animir/node-rate-limiter-flexible) | Node.js rate limiting with Redis backend. Per-user command throttling. ⭐ | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
-| [Perspective API](https://www.perspectiveapi.com/) | Google's ML toxicity detection. Free for non-commercial automod use. | ![Free](https://img.shields.io/badge/FREE-57F287?style=flat-square) |
+| [rate-limiter-flexible](https://github.com/animir/node-rate-limiter-flexible) | Node.js rate limiting with Redis backend. Per-user command throttling. **Recommended.** | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
 | [bottleneck](https://github.com/SGrondin/bottleneck) | JS job scheduler and rate limiter. Queue and throttle API calls. | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
 | [jsonwebtoken](https://github.com/auth0/node-jsonwebtoken) | JWT implementation for secure dashboard authentication. | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
 | [bcrypt](https://github.com/kelektiv/node.bcrypt.js) | Password hashing for any user-facing auth system. | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
@@ -526,18 +512,18 @@
 
 ---
 
-## 📖 Learning Resources
+<a name="learning"></a>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=5865F2&height=3&section=header" width="100%"/>
+## <img src="assets/book-open.svg" width="24" alt=""> Learning Resources
 
-### 📄 Official Documentation
+### Official Documentation
 
 <details open>
 <summary><b>Show docs</b></summary>
 
 | Resource | Description |
 |----------|-------------|
-| [Discord Developer Docs](https://discord.com/developers/docs/intro) | The official, authoritative reference for the entire Discord platform. ⭐ |
+| [Discord Developer Docs](https://discord.com/developers/docs/intro) | The official, authoritative reference for the entire Discord platform. **Recommended.** |
 | [discord.js Guide](https://discordjs.guide/) | Comprehensive official guide — slash commands, sharding, components, and more. |
 | [discord.py Docs](https://discordpy.readthedocs.io/) | Full discord.py API reference with examples. |
 | [Pycord Docs](https://docs.pycord.dev/) | Official Pycord docs with slash command and UI component examples. |
@@ -546,14 +532,14 @@
 
 </details>
 
-### 🎥 Video Tutorials
+### Video Tutorials
 
 <details>
 <summary><b>Show channels</b></summary>
 
 | Channel | Focus | Badge |
 |---------|-------|-------|
-| [Under Ctrl](https://www.youtube.com/@UnderCtrl) | discord.js v14 — slash commands, buttons, modals, autocomplete. ⭐ | ![Free](https://img.shields.io/badge/FREE-57F287?style=flat-square) |
+| [Under Ctrl](https://www.youtube.com/@UnderCtrl) | discord.js v14 — slash commands, buttons, modals, autocomplete. **Recommended.** | ![Free](https://img.shields.io/badge/FREE-57F287?style=flat-square) |
 | [Worn Off Keys](https://www.youtube.com/@WornOffKeys) | discord.js tutorials with real-world examples. | ![Free](https://img.shields.io/badge/FREE-57F287?style=flat-square) |
 | [Tech With Tim](https://www.youtube.com/@TechWithTim) | Python-focused, includes a discord.py bot series. | ![Free](https://img.shields.io/badge/FREE-57F287?style=flat-square) |
 | [Bro Code](https://www.youtube.com/@BroCodez) | Quick and clear Python Discord bot tutorials. | ![Free](https://img.shields.io/badge/FREE-57F287?style=flat-square) |
@@ -561,7 +547,7 @@
 
 </details>
 
-### 📝 Written Guides & Blogs
+### Written Guides & Blogs
 
 <details>
 <summary><b>Show guides</b></summary>
@@ -578,15 +564,17 @@
 
 ---
 
-## 💬 Communities
+<a name="communities"></a>
+
+## <img src="assets/users.svg" width="24" alt=""> Communities
 
 <details open>
 <summary><b>Show communities</b></summary>
 
 | Community | Description |
 |-----------|-------------|
-| [Discord API Server](https://discord.gg/discord-api) | Official Discord server for developers building on the platform. ⭐ |
-| [discord.js Official](https://discord.gg/djs) | Official discord.js community — get help from maintainers. ⭐ |
+| [Discord API Server](https://discord.gg/discord-api) | Official Discord server for developers building on the platform. **Recommended.** |
+| [discord.js Official](https://discord.gg/djs) | Official discord.js community — get help from maintainers. **Recommended.** |
 | [discord.py Server](https://discord.gg/dpy) | Official discord.py community with active support channels. |
 | [Pycord Community](https://discord.gg/pycord) | Active community for the Pycord fork. |
 | [Sapphire Community](https://discord.gg/sapphiredev) | Sapphire Framework support and discussion. |
@@ -598,47 +586,30 @@
 
 ---
 
-## 📊 Bot Listing Platforms
+<a name="listings"></a>
+
+## <img src="assets/chart-column.svg" width="24" alt=""> Bot Listing Platforms
 
 <details open>
 <summary><b>Show platforms</b></summary>
 
 | Platform | Description | Badge |
 |----------|-------------|-------|
-| [top.gg](https://top.gg/) | Largest Discord bot listing site. Vote webhooks + full API. ⭐ | ![Free](https://img.shields.io/badge/FREE-57F287?style=flat-square) |
+| [top.gg](https://top.gg/) | Largest Discord bot listing site. Vote webhooks + full API. **Recommended.** | ![Free](https://img.shields.io/badge/FREE-57F287?style=flat-square) |
 | [Discord Bot List (DBL)](https://discordbotlist.com/) | Popular listing with API, analytics, and vote tracking. | ![Free](https://img.shields.io/badge/FREE-57F287?style=flat-square) |
 | [discords.com](https://discords.com/) | Bot and server discovery with analytics dashboard. | ![Free](https://img.shields.io/badge/FREE-57F287?style=flat-square) |
-| [infinitybots.gg](https://infinitybots.gg/) - | Bot listing with reviews and vote tracking. | ![Free](https://img.shields.io/badge/FREE-57F287?style=flat-square) |
-| [BotBlock API](https://botblock.org/) | Post bot stats to **all** major listing sites with one API call. ⭐ | ![Free](https://img.shields.io/badge/FREE-57F287?style=flat-square) |
+| [infinitybots.gg](https://infinitybots.gg/) | Bot listing with reviews and vote tracking. | ![Free](https://img.shields.io/badge/FREE-57F287?style=flat-square) |
+| [BotBlock API](https://botblock.org/) | Post bot stats to **all** major listing sites with one API call. **Recommended.** | ![Free](https://img.shields.io/badge/FREE-57F287?style=flat-square) |
 
 </details>
 
 ---
 
-## 🤝 Contributing
 
-All contributions are welcome! Please follow these rules:
+## Contributing
 
-- ✅ Check that the resource isn't already listed
-- ✅ Confirm the resource is actively maintained
-- ✅ Keep entries alphabetical within each section
-- ✅ Include the correct cost badge
-- ✅ Write a short, descriptive note (not just the tagline)
-- ❌ No affiliate links
-- ❌ No self-promotion without genuine value
+Suggestions and fixes are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request.
 
-Read [CONTRIBUTING.md](./CONTRIBUTING.md) for the full guide.
+## License
 
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,30&height=120&section=footer" width="100%"/>
-
-**Built with 💙 for the Discord bot developer community**
-
-[![Star this repo](https://img.shields.io/github/stars/dev-sae19/discord-bot-resources?style=social)](.)
-
-*If this helped you, consider giving it a ⭐ — it means a lot!*
-
-</div>
+Released under the [MIT License](LICENSE).
